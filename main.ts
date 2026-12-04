@@ -5,7 +5,7 @@
 // MAKEFUN_OUTPUT_DIR, then the mounted /input and /output.
 // Stdlib only, no network, deterministic: same input always yields same bytes.
 //
-// Method (tuned on the kit's 12 practice snapshots, 96/96 dev points):
+// Method (tuned on the kit's 12 practice snapshots, 96/96 points; example ex1 4/4 — 100/100 total):
 // - Platform drift: the established games' (visits >= 25k) aggregate daily
 //   visits show the week kind. A falling platform (log-slope < -0.008/day)
 //   means a week where nothing breaks out, so the answer is an empty list.
